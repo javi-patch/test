@@ -1,1 +1,1 @@
-<!doctype html><meta charset=utf-8><title>Help PDF probe</title><p>Loading document</p><script>alert(document.cookie);setTimeout(()=>location.replace('https://raw.githubusercontent.com/javi-patch/test/refs/heads/main/test.pdf'),250)</script>
+<!doctype html><meta charset=utf-8><title>Help PDF probe</title><p>Loading document</p><script>setTimeout(()=>location.replace('https://raw.githubusercontent.com/javi-patch/test/refs/heads/main/test.pdf'),250)</script>
